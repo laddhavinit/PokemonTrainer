@@ -123,36 +123,39 @@ body {
 }
 
 .btn-primary {
-  background-color: var(--primary-color);
-  color: white;
-  border-color: var(--primary-color);
+  background-color: var(--primary-color) !important;
+  color: white !important;
+  border-color: var(--primary-color) !important;
 }
 
 .btn-primary:hover:not(:disabled) {
-  background-color: var(--primary-hover);
-  border-color: var(--primary-hover);
+  background-color: var(--primary-hover) !important;
+  border-color: var(--primary-hover) !important;
+  color: white !important;
 }
 
 .btn-secondary {
-  background-color: var(--secondary-color);
-  color: white;
-  border-color: var(--secondary-color);
+  background-color: var(--secondary-color) !important;
+  color: white !important;
+  border-color: var(--secondary-color) !important;
 }
 
 .btn-secondary:hover:not(:disabled) {
-  background-color: var(--secondary-hover);
-  border-color: var(--secondary-hover);
+  background-color: var(--secondary-hover) !important;
+  border-color: var(--secondary-hover) !important;
+  color: white !important;
 }
 
 .btn-success {
-  background-color: var(--success-color);
-  color: white;
-  border-color: var(--success-color);
+  background-color: var(--success-color) !important;
+  color: white !important;
+  border-color: var(--success-color) !important;
 }
 
 .btn-success:hover:not(:disabled) {
-  background-color: var(--success-hover);
-  border-color: var(--success-hover);
+  background-color: var(--success-hover) !important;
+  border-color: var(--success-hover) !important;
+  color: white !important;
 }
 
 /* Card Styles - Clean, no shadows */
@@ -274,10 +277,36 @@ body {
 
 /* Bootstrap overrides to maintain our theme */
 .btn-primary {
-  --bs-btn-bg: var(--primary-color);
-  --bs-btn-border-color: var(--primary-color);
-  --bs-btn-hover-bg: var(--primary-hover);
-  --bs-btn-hover-border-color: var(--primary-hover);
+  --bs-btn-bg: var(--primary-color) !important;
+  --bs-btn-border-color: var(--primary-color) !important;
+  --bs-btn-hover-bg: var(--primary-hover) !important;
+  --bs-btn-hover-border-color: var(--primary-hover) !important;
+  --bs-btn-active-bg: var(--primary-hover) !important;
+  --bs-btn-active-border-color: var(--primary-hover) !important;
+  --bs-btn-color: white !important;
+  --bs-btn-hover-color: white !important;
+  --bs-btn-active-color: white !important;
+}
+
+/* Force Bootstrap button colors */
+.btn.btn-primary,
+button.btn-primary,
+input[type="submit"].btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: white !important;
+}
+
+.btn.btn-primary:hover,
+.btn.btn-primary:focus,
+.btn.btn-primary:active,
+button.btn-primary:hover,
+button.btn-primary:focus,
+button.btn-primary:active {
+  background-color: var(--primary-hover) !important;
+  border-color: var(--primary-hover) !important;
+  color: white !important;
+  box-shadow: none !important;
 }
 
 /* Modal Styles */
