@@ -152,7 +152,6 @@
                 <li><strong>User Authentication:</strong> Trainer name-based login with route protection</li>
                 <li><strong>Pokémon Catalogue:</strong> Paginated browsing of 200 Pokémon (20 per page)</li>
                 <li><strong>Personal Collection:</strong> View and manage caught Pokémon with real-time updates</li>
-                <li><strong>Persistent Data:</strong> User-specific data storage that survives logout/login cycles</li>
                 <li><strong>Route Guards:</strong> Prevent unauthorized access and auto-redirect logged-in users</li>
                 <li><strong>Responsive Design:</strong> Mobile-first approach with 4-card grid layout</li>
                 <li><strong>Smart Pagination:</strong> Efficient navigation with page indicators and smooth scrolling</li>
@@ -193,7 +192,6 @@ src/app/
 │   ├── pokemon.service.ts   # Pokémon data & state management
 │   └── trainer.service.ts   # User authentication & state
 ├── guards/
-│   ├── auth.guard.ts        # Protects authenticated routes
 │   └── landing.guard.ts     # Redirects logged-in users
 └── app.routes.ts            # Route configuration with guards
                 </div>
